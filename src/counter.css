@@ -1,0 +1,12 @@
+.div-cointainer h1 {
+    border : solid;
+    padding: 10px;
+    border-radius : 6px;
+}
+
+.div-cointainer button {
+    padding: 10px;
+    border: solid;
+    border-radius : 6px;
+    font-size : 25px
+}
